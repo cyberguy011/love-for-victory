@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Victor's Private Heart 💜</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 25px 15px;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      color: white;
+      background: linear-gradient(145deg, #160822, #421568);
+    }
+
+    .container {
+      max-width: 650px;
+      margin: 40px auto;
+      padding: 25px;
+      background: #281039;
+      border: 1px solid #a855f7;
+      border-radius: 22px;
+      box-shadow: 0 0 30px #a855f733;
+    }
+
+    h1, h2 { color: #e9c4ff; }
+
+    .subtitle { color: #d6b5e9; }
+
+    input {
+      width: 100%;
+      padding: 15px;
+      margin: 10px 0;
+      border: 1px solid #a855f7;
+      border-radius: 10px;
+      background: #170a24;
+      color: white;
+      font-size: 16px;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      margin-top: 12px;
+      border: 0;
+      border-radius: 12px;
+      background: #a855f7;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .answer-card {
+      margin-top: 18px;
+      padding: 18px;
+      border: 1px solid #8050a5;
+      border-radius: 14px;
+      background: #351749;
+    }
+
+    .question-title {
+      color: #e9c4ff;
+      font-weight: bold;
+    }
+
+    .answer-text {
+      line-height: 1.7;
+      overflow-wrap: anywhere;
+    }
+
+    .hidden { display: none; }
+
+    #status {
+      color: #e9c4ff;
+      line-height: 1.6;
+    }
+
+    .logout {
+      background: #7135a1;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <h1>👑 Victor's Private Heart 💜</h1>
+    <p class="subtitle">
+      Welcome to your private dashboard.
+      Only Victor can view Victory's answers.
+    </p>
+
+    <section id="loginSection">
+      <h2>Private Login 🔐</h2>
+
+      <form id="loginForm">
+        <input
+          type="email"
+          id="email"
+          placeholder="Your email address"
+          autocomplete="username"
+          required
+        >
+
+        <input
+          type="password"
+          id="password"
+          placeholder="Your password"
+          autocomplete="current-password"
+          required
+        >
+
+        <button type="submit">Enter My Dashboard 💜</button>
+      </form>
+    </section>
+
+    <p id="status" role="status"></p>
+
+    <section id="dashboardSection" class="hidden">
+      <h2>💌 Victory's Answers</h2>
+      <p id="submissionCount"></p>
+      <div id="answersList"></div>
+
+      <button id="refreshButton">Refresh Answers</button>
+      <button id="logoutButton" class="logout">Log Out</button>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
+
