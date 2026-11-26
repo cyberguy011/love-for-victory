@@ -27,3 +27,27 @@ function createHeart() {
 
 setInterval(createHeart, 700);
 
+
+function unlockHeart(event) {
+  event.preventDefault();
+
+  const form = document.getElementById("loveQuiz");
+  const unlocked = document.getElementById("heartUnlocked");
+
+  if (!form.reportValidity()) {
+    return;
+  }
+
+  form.style.display = "none";
+  unlocked.classList.remove("hidden");
+
+  unlocked.scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+
+  for (let i = 0; i < 20; i++) {
+    setTimeout(createHeart, i * 150);
+  }
+}
+
