@@ -1,0 +1,153 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #170827;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 22px;
+  background: #220d38;
+  color: #e5c7ff;
+  font-size: 13px;
+}
+
+.logo {
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero {
+  min-height: 85vh;
+  padding: 100px 20px 60px;
+  background: radial-gradient(circle, #512080, #170827 70%);
+}
+
+.crown {
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+.small {
+  color: #d8aaff;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+h1 {
+  font-size: clamp(32px, 8vw, 55px);
+  margin: 25px 0;
+}
+
+h1 span {
+  color: #d9a5ff;
+}
+
+.description {
+  max-width: 450px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+  color: #e2d2f0;
+}
+
+button {
+  padding: 16px 28px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #a855f7, #e879f9);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+.message {
+  max-width: 450px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #351650;
+  border: 1px solid #b76bfa;
+  border-radius: 18px;
+  line-height: 1.8;
+}
+
+.hidden {
+  display: none;
+}
+
+.love-section {
+  padding: 70px 20px;
+}
+
+.love-section h2,
+.final-section h2 {
+  color: #d9a5ff;
+  margin-bottom: 30px;
+}
+
+.love-card {
+  max-width: 420px;
+  margin: 20px auto;
+  padding: 28px;
+  background: #29123e;
+  border: 1px solid #63358a;
+  border-radius: 18px;
+}
+
+.love-card h3 {
+  color: #e6c1ff;
+  margin-bottom: 12px;
+}
+
+.love-card p,
+.final-section p {
+  color: #d8c5e8;
+  line-height: 1.8;
+}
+
+.final-section {
+  padding: 65px 20px;
+  background: #230e36;
+}
+
+.signature {
+  margin-top: 35px;
+  line-height: 1.7;
+}
+
+footer {
+  padding: 25px;
+  color: #bd9bd6;
+  font-size: 12px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  color: #d8a5ff;
+  animation: floatUp 7s linear forwards;
+  pointer-events: none;
+  z-index: 10;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
